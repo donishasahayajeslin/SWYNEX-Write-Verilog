@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (reset=0 enable=1 input_a=1 input_b=1),1,Pending simulation,Pending,Add simulator screenshot or log
+T02,Missing input (input_b=x),x,Pending simulation,Pending,Add simulator screenshot or log
+T03,Constraint violation (input_a=z; binary input constraint),x,Pending simulation,Pending,Add simulator screenshot or log
